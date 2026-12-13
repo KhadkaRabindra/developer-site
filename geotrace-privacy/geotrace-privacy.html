@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Privacy Policy — GeoTrace</title>
-<meta name="description" content="GeoTrace privacy policy: what we collect, why, and how it's used — including Land Reports, online map layers, cloud sync, analytics, crash reporting, ads, and in-app purchases.">
+<meta name="description" content="GeoTrace privacy policy: what we collect, why, and how it's used — including Land Reports, AI features, online map layers, cloud sync, analytics, crash reporting, ads, and in-app purchases.">
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Crect width='26' height='26' rx='6' fill='%2316241C'/%3E%3Cpath d='M4 20 L9 8 L14 16 L18 6 L22 20' stroke='%235C9169' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3Ccircle cx='4' cy='20' r='2' fill='%23D68C45'/%3E%3Ccircle cx='22' cy='20' r='2' fill='%23D68C45'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -287,7 +287,7 @@
     <div class="hero-eyebrow">🔒 Your privacy, surveyed plainly</div>
     <h1>What we collect,<br><em>plainly stated</em>.</h1>
     <p>GeoTrace is a GPS land-measurement app. Your saved measurements are stored on your device, but some features send location data off it: Land Reports, online map layers, place search, elevation profiles, shared projects, and cloud sync for GeoTrace Pro. The app also uses Google services for analytics, crash reporting, ads, and in-app purchases. This page tells you exactly what each one does.</p>
-    <div class="hero-meta">Last updated <b>December 11, 2026</b><span class="sep">·</span>Effective immediately</div>
+    <div class="hero-meta">Last updated <b>December 13, 2026</b><span class="sep">·</span>Effective immediately</div>
 
     <div class="scorecard">
       <div class="score-cell"><div class="k">Account required</div><div class="v">No — optional</div></div>
@@ -342,6 +342,8 @@
             <tr><td data-label="Data type">Map area on screen, while an online map layer is on</td><td data-label="Collected?"><span class="tag tag-shared">When a layer is on</span></td><td data-label="Where it goes">The government or commercial map service providing that layer</td></tr>
             <tr><td data-label="Data type">Text you type into place search</td><td data-label="Collected?"><span class="tag tag-shared">When you search</span></td><td data-label="Where it goes">Google geocoding and place services</td></tr>
             <tr><td data-label="Data type">Land Reports you generate</td><td data-label="Collected?"><span class="tag tag-shared">Yes</span></td><td data-label="Where it goes">Local storage; also stored against your account in Google Firestore if you're signed in</td></tr>
+            <tr><td data-label="Data type">Job quotes, including customers' names, contact details and addresses</td><td data-label="Collected?"><span class="tag tag-shared">Not by us</span></td><td data-label="Where it goes">Local storage and the app's backup file on your device. Android's own backup, if you use it, may also save copies of sent quotes to your Google account</td></tr>
+            <tr><td data-label="Data type">The job description you enter in "Fill in with AI"</td><td data-label="Collected?"><span class="tag tag-shared">When you use it</span></td><td data-label="Where it goes">Our servers (Google Cloud), then Anthropic, which turns it into quote lines</td></tr>
             <tr><td data-label="Data type">Name / Email / User ID</td><td data-label="Collected?"><span class="tag tag-shared">If you sign in</span></td><td data-label="Where it goes">Firebase Authentication (Google), and stored in our Google Firestore database to identify your account and for support</td></tr>
             <tr><td data-label="Data type">App usage / interaction events</td><td data-label="Collected?"><span class="tag tag-shared">Yes</span></td><td data-label="Where it goes">Firebase Analytics (Google), and an event log in our Google Firestore database linked to your user ID, and to your email if you're signed in</td></tr>
             <tr><td data-label="Data type">App warnings and errors</td><td data-label="Collected?"><span class="tag tag-shared">Yes</span></td><td data-label="Where it goes">Our Google Firestore database, linked to your user ID, with app version and device model</td></tr>
@@ -398,6 +400,8 @@
           <li><strong>Owner name search</strong> (Pro, in US states that publish owner names) — when you type a name in location search, the name and an area of about 50 km around the map go to that state's government parcel service, which returns the matching parcels from its public county records (up to 20). If you don't have Pro, the service is asked only for the number of matches, and no names are sent to your phone. The search runs on your phone; we don't keep the names you type or the results</li>
           <li><strong>Address to parcel and joined parcels</strong> — when you pick a street address in a covered region, its map position goes to that region's parcel service to find the parcel there. When you join neighbouring parcels into one plot, each parcel you tap is looked up the same way, and the joined outline and the parcel numbers are saved with the plot</li>
           <li><strong>Currency rates</strong> — the price calculator gets exchange rates from open.er-api.com; no location is sent</li>
+          <li><strong>Fill in with AI</strong> (job quotes, GeoTrace Pro) — when you tap "Fill in the quote", the job description you typed or dictated, and whether you use feet or metric, go to our servers and on to <strong>Anthropic</strong> (Claude, an AI model), which turns the description into quote lines and prices. We don't add your name, email, account ID, location, or the customer details saved on the quote, and our servers don't store or log the description. Please leave customer details out of it. AI can make mistakes, so check the quote before you send it. To check your purchase and daily limit, our servers use your user ID and keep a count of uses against your purchase</li>
+          <li><strong>Voice input</strong> — when you tap a microphone button, your phone's speech service (usually Google's) turns your speech into text. GeoTrace receives only the text, not the recording</li>
         </ul>
         <p>Each of these providers handles requests under its own privacy terms.</p>
       </div>
@@ -488,6 +492,8 @@
           <li>Synced and shared project data, including GPS coordinates and photos, and Land Reports saved to your account are stored in Google Firestore and Cloud Storage until you delete them or request account deletion</li>
           <li>Our own event log and error reports are kept until we delete them</li>
           <li>Land Report lookup results are kept in the shared cache, by approximate location, for up to about a year or longer for data that rarely changes</li>
+          <li>Job quotes are kept on your device until you delete them or remove the app. The app's backup file, in your Download/GeoTrace folder, also contains them and can remain after you remove the app</li>
+          <li>For "Fill in with AI", our servers keep only a count of uses, not your descriptions. Anthropic handles them under its own terms</li>
           <li>If you sign in (with or without Pro), your email, display name, and device/install record are retained in Google Firestore until you request deletion</li>
           <li>Analytics and crash data are retained by Google according to Firebase's standard retention periods (typically up to 14 months for Analytics)</li>
           <li>Deleting the app removes locally stored data from your device; it does not delete data already synced to your account — ask us to remove that (see Your Rights & Choices below)</li>
@@ -505,7 +511,7 @@
           <li><strong>Firebase Authentication</strong> — anonymous ID and optional sign-in</li>
           <li><strong>Firebase Firestore</strong> — cloud sync of project data for Pro subscribers, shared projects, saved Land Reports, our own account and install records, event log, error reports, and app feedback</li>
           <li><strong>Firebase Cloud Storage</strong> — plot photos in synced or shared projects</li>
-          <li><strong>Cloud Functions for Firebase</strong> — Land Reports, elevation profiles, invitations, and notifications</li>
+          <li><strong>Cloud Functions for Firebase</strong> — Land Reports, elevation profiles, "Fill in with AI", invitations, and notifications</li>
           <li><strong>Firebase App Check and Play Integrity</strong> — confirm requests come from the genuine app</li>
           <li><strong>Firebase Remote Config</strong> — turn features on or off remotely</li>
           <li><strong>Google Earth Engine</strong> — Land Report analysis</li>
@@ -560,7 +566,7 @@
 
 <footer>
   <div class="wrap">© 2026 <span class="field">GeoTrace</span> · Land Measurement App · All rights reserved</div>
-  <div class="wrap" style="margin-top:6px;">This policy is effective as of November 17, 2026</div>
+  <div class="wrap" style="margin-top:6px;">This policy is effective as of December 13, 2026</div>
 </footer>
 
 <a href="#top" class="back-to-top" id="backToTop" aria-label="Back to top">
